@@ -1,0 +1,2 @@
+/Users/iskandar/Development/BelajarFlutter/todo_app/android/app/.cxx/Debug/5r2k2k5w/x86/CMakeFiles/rebuild_cache.dir
+/Users/iskandar/Development/BelajarFlutter/todo_app/android/app/.cxx/Debug/5r2k2k5w/x86/CMakeFiles/edit_cache.dir
