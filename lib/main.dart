@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:todo_app/pages/home_screen.dart';
+import 'screens/list_screen.dart';
+import 'widgets/list_content.dart';
 
 void main() {
   runApp(const MyApp());
@@ -21,7 +22,7 @@ class _MyAppState extends State<MyApp> {
       theme: ThemeData(
         useMaterial3: true,
       ),
-      home: const HomeScreen(),
+      home: ListScreen(),
     );
   }
 }
